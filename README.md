@@ -53,7 +53,7 @@ The honest finding — a weak lagged correlation of 0.049 — is itself a valuab
 
 | Dataset | Source | Rows | Licence |
 |---|---|---|---|
-| WallStreetBets Reddit posts | [Kaggle — gpreda](https://www.kaggle.com/datasets/gpreda/reddit-wallstreetbets-posts) | 50,000 | Public |
+| WallStreetBets Reddit posts | [Kaggle — thomaskonstantin](https://www.kaggle.com/code/thomaskonstantin/reddit-wallstreetbets-posts-sentiment-analysis) | 50,000 | Public |
 | GME stock price data | Yahoo Finance / manual | 29 trading days | Public |
 
 ### Key columns used
@@ -145,7 +145,7 @@ pip install torch transformers
 
 ### 3. Download the Reddit data
 
-Go to [Kaggle — WallStreetBets Posts](https://www.kaggle.com/datasets/gpreda/reddit-wallstreetbets-posts) and download `reddit_wsb.csv`. Save it in the project folder.
+Go to [Kaggle — WallStreetBets Posts](https://www.kaggle.com/code/thomaskonstantin/reddit-wallstreetbets-posts-sentiment-analysis) and download `reddit_wsb.csv`. Save it in the project folder.
 
 ### 4. Run the notebook
 
@@ -176,7 +176,7 @@ Open `sentiment_analysis.ipynb` and run all cells in order.
 
 - [VADER](https://github.com/cjhutto/vaderSentiment) by C.J. Hutto for the sentiment analysis library
 - [FinBERT](https://huggingface.co/ProsusAI/finbert) by ProsusAI for the financial sentiment model
-- [Kaggle dataset](https://www.kaggle.com/datasets/gpreda/reddit-wallstreetbets-posts) by Gabriel Preda
+- [Kaggle dataset](https://www.kaggle.com/code/thomaskonstantin/reddit-wallstreetbets-posts-sentiment-analysis) by Thomas Konstantin
 
 ---
 
